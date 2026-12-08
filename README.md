@@ -16,7 +16,7 @@ already believes, and it records *why*, with numbers.
 
 **1. Get the code**
 ```bash
-git clone https://github.com/Dhanush-51/project.git
+git clone https://github.com/sravan216/specto.git
 cd project
 ```
 
